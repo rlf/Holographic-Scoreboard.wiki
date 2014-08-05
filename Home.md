@@ -1,6 +1,6 @@
 A generic plugin that allows for easy creation of Holographic Scoreboards using the [HolographicDisplays] plugin.
 
-[Wiki](https://github.com/rlf/Holographic-Scoreboard/wiki)
+<a style="font-size:300%" href="https://github.com/rlf/Holographic-Scoreboard/wiki">Wiki</a>
 
 # Introduction
 Ever really missed a huge billboard displaying your awesome rating in some weird discipline on your server?
@@ -14,7 +14,7 @@ Want to show the richest players on your server?
 ```
 
 Will give you something like this:
-![ExampleScreen]
+![ExampleScreen](http://dev.bukkit.org/media/images/75/432/baltop.png "Example Screenie")
 
 Want to show the most awesome Unarmed in an mcMMO environment?
 
@@ -40,7 +40,7 @@ This plugin **requires** [HolographicDisplays] and [ProtocolLib].
 **NOTE:** If you are upgrading to v1.3.4 (replacing an existing installation), make sure to remove the existing jar-file first - the jar-file has been renamed.
 
 ## Usage
-![UsageScreen]
+![UsageScreen](http://dev.bukkit.org/media/images/74/865/usage.png "Usage ScreenShot")
 
 ## Configuration
 Simply use the command line:
@@ -56,8 +56,8 @@ Simply use the command line:
 * or the [Bugs] on GitHub
 
 ## Contributing
-* Check out the code, and contribute! [![GitHubLogo]][GitHub]
-* or [Donate][PayPal] using [![PayPalLogo]][PayPal]
+* Check out the code, and contribute! [![GitHubLogo](http://describeme.museumvictoria.com.au/assets/logo-github.png "GitHubLogo")][GitHub]
+* or [Donate][PayPal] using [![PayPalLogo](http://rhema.fm/wp-content/uploads/2013/10/paypal.png "PayPal Logo")][PayPal]
 
 ## Disclaimer
 This plugin utilizes Hidendra's plugin metrics system, which means that the following information is collected and sent to mcstats.org:
@@ -87,11 +87,6 @@ Latest beta-release: [v1.3.4](https://github.com/rlf/Holographic-Scoreboard/rele
 [ProtocolLib]: http://dev.bukkit.org/bukkit-plugins/protocollib "ProtocolLib"
 [Enhancements]: https://github.com/rlf/Holographic-Scoreboard/issues?labels=enhancement&page=1&state=open "Enhancements"
 [Bugs]: https://github.com/rlf/Holographic-Scoreboard/issues?labels=bug&page=1&state=open "Bugs"
-
-[GitHubLogo]: http://describeme.museumvictoria.com.au/assets/logo-github.png "GitHubLogo"
 [GitHub]: https://github.com/rlf/Holographic-Scoreboard "GitHub"
 [PayPal]: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=KXXBFNC8X2KQN&lc=DK&item_number=bukkit%2dholographic%2dscoreboard&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted "Donate"
-[PayPalLogo]: http://rhema.fm/wp-content/uploads/2013/10/paypal.png "PayPal Logo"
 
-[UsageScreen]: http://dev.bukkit.org/media/images/74/865/usage.png "Usage ScreenShot"
-[ExampleScreen]: http://dev.bukkit.org/media/images/75/432/baltop.png "Example Screenie"
