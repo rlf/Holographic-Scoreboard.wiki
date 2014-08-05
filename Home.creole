@@ -1,0 +1,75 @@
+A generic plugin that allows for easy creation of Holographic Scoreboards using the [[http://dev.bukkit.org/bukkit-plugins/holographic-displays/|Holographic Displays]] plugin.
+
+**[[https://github.com/rlf/Holographic-Scoreboard/wiki|Wiki]]**
+
+== Introduction ==
+Ever really missed a huge billboard displaying your awesome rating in some weird discipline on your server?
+
+Wait no more! HolographicScoreboard will enable you to project anything you can get from commands displayed in beautiful holograms, and updated at fixed intervals.
+
+Want to show the richest players on your server?
+<<code lua>>
+/hgs create richies 10m console baltop
+<</code>>
+Will give you something like this:
+{{http://dev.bukkit.org/media/images/75/432/baltop.png|baltop}}
+Want to show the most awesome Unarmed in an mcMMO environment?
+<<code lua>>
+/hgs create unarmed 5m console mctop unarmed
+<</code>>
+
+If you want to cleanup all holograms:
+<<code lua>>
+/hgs cleanup
+<</code>>
+
+Refresh a specific scoreboard NOW:
+<<code lua>>
+/hgs refresh richies
+<</code>>
+=== Installation ===
+This plugin **requires** [[http://dev.bukkit.org/bukkit-plugins/holographic-displays/|HolographicDisplays]] and [[http://dev.bukkit.org/bukkit-plugins/protocollib|ProtocolLib]].
+
+**NOTE:** If you are upgrading to v1.3.4 (replacing an existing installation), make sure to remove the existing jar-file first - the jar-file has been renamed.
+
+=== Usage ===
+{{http://dev.bukkit.org/media/images/74/865/usage.png|Usage}}
+
+===[[Configuration]]===
+Simply use the command line:
+<<quote Console>>##<<color 00AAAA>>/hgs <</color>><<color FFAA00>>create<</color>><<color 00AA00>> myscoreboard 10m console bt top pvp 1<</color>>##<</quote>>
+
+=== Permission ===
+* One to rule-em all: ##holographicscoreboard.admin##
+
+=== TODO ===
+* Check out [[https://github.com/rlf/Holographic-Scoreboard/issues?labels=enhancement&page=1&state=open|Enhancements]]
+* or the [[https://github.com/rlf/Holographic-Scoreboard/issues?labels=bug&page=1&state=open|Bugs]] on GitHub
+
+=== Contributing ===
+{{http://describeme.museumvictoria.com.au/assets/logo-github.png}}  [[https://github.com/rlf/Holographic-Scoreboard]] 
+[[https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=KXXBFNC8X2KQN&lc=DK&item_number=bukkit%2dholographic%2dscoreboard&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted|{{http://rhema.fm/wp-content/uploads/2013/10/paypal.png}}]]
+
+=== Disclaimer ===
+This plugin utilizes Hidendra's plugin metrics system, which means that the following information is collected and sent to mcstats.org:
+
+* A unique identifier
+* The server's version of Java
+* Whether the server is in offline or online mode
+* The plugin's version
+* The server's version
+* The OS version/name and architecture
+* The core count for the CPU
+* The number of players online
+* The Metrics version
+
+Opting out of this service can be done by editing plugins/Plugin Metrics/config.yml and changing opt-out to true.
+
+=== Beta Releases ===
+These builds have not been approved by the BukkitDev staff.
+Use them at your own risk.
+
+If you need pre-releases before Bukkit has approved them, they are available here:
+https://github.com/rlf/Holographic-Scoreboard/releases
+
+Latest beta-release: [[https://github.com/rlf/Holographic-Scoreboard/releases/download/v1.3.4/HolographicScoreboard.jar|v1.3.4]]
