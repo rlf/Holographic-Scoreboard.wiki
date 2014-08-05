@@ -1,7 +1,7 @@
 # Table of Content
 1. [Introduction](#introduction)
 2. [Commands](#commands)
-    1. [Create Command](#create)
+    1. [Create Command](#create-command)
 
 # Introduction
 The commands listed below uses the following syntax:
@@ -26,3 +26,17 @@ Holographic Scoreboard v1.3.4 by R4zorax
 ```
 
 ## Create Command
+The create command is the most complex of them all, so described in a bit more detail here.
+
+```/hgs create <id> <interval> <player|console> <cmd>```
+
+* `<id>` - A unique identifier for the scoreboard that is being created
+* `<interval>` - An interval in the syntax of `<num><h|m|s>` i.e. `12m` will refresh the command every 12 minutes.
+* `<player|console>` - Whether the command requires to be executed on behalf of a player, or can be executed as console (recommended).
+* `<cmd>` - The actual command to execute every interval.
+
+**Example**
+```
+/hgs create economy 10m console baltop
+```
+Will create a scoreboard with id `economy` at the players current location, that will execute the command `/baltop` every `10m` as the `console`
