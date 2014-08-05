@@ -89,4 +89,3 @@ Latest beta-release: [v1.3.4](https://github.com/rlf/Holographic-Scoreboard/rele
 [Bugs]: https://github.com/rlf/Holographic-Scoreboard/issues?labels=bug&page=1&state=open "Bugs"
 [GitHub]: https://github.com/rlf/Holographic-Scoreboard "GitHub"
 [PayPal]: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=KXXBFNC8X2KQN&lc=DK&item_number=bukkit%2dholographic%2dscoreboard&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted "Donate"
-
