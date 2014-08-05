@@ -1,6 +1,7 @@
 # Table of Content
 1. [Introduction](#introduction)
 2. [Commands](#commands)
+    1. [Create Command](#create)
 
 # Introduction
 The commands listed below uses the following syntax:
@@ -23,3 +24,5 @@ Holographic Scoreboard v1.3.4 by R4zorax
 /hgs cleanup                                        - Removes all holograms
 /hgs refresh [id]                                   - Refreshes scoreboards now
 ```
+
+## Create Command
